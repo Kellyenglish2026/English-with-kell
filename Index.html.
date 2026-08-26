@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4f46e5">
+
+<title>English with Kelly</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f5f7fb;
+  color:#172033;
+}
+
+header{
+  background:linear-gradient(135deg,#4f46e5,#7c3aed);
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+}
+
+header h1{margin:0 0 8px}
+header p{margin:0}
+
+nav{
+  display:flex;
+  gap:7px;
+  overflow:auto;
+  background:white;
+  padding:10px;
+  position:sticky;
+  top:0;
+  z-index:5;
+}
+
+nav button{
+  border:0;
+  border-radius:20px;
+  padding:10px 14px;
+  background:#eef0ff;
+  color:#3730a3;
+  font-weight:bold;
+  white-space:nowrap;
+}
+
+main{
+  max-width:800px;
+  margin:auto;
+  padding:15px;
+}
+
+.card{
+  background:white;
+  border-radius:18px;
+  padding:20px;
+  margin:15px 0;
+  box-shadow:0 5px 18px #0000000d;
+}
+
+.page{display:none}
+.page.active{display:block}
+
+.btn{
+  background:#4f46e5;
+  color:white;
+  border:0;
+  padding:12px 17px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+input{
+  width:100%;
+  padding:13px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  margin:8px 0 12px;
+}
+
+.word{
+  display:flex;
+  justify-content:space-between;
+  padding:12px 0;
+  border-bottom:1px solid #eee;
+}
+
+.status{
+  background:#f3f4f6;
+  padding:12px;
+  border-radius:10px;
+  margin-top:12px;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  color:#667085;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🇬🇧 English with Kelly</h1>
+<p>Learn English every day 💪</p>
+</header>
+
+<nav>
+<button onclick="page('home')">Home</button>
+<button onclick="page('lesson')">Lesson</button>
+<button onclick="page('words')">Vocabulary</button>
+<button onclick="page('grammar')">Grammar</button>
+<button onclick="page('quiz')">Quiz</button>
+<button onclick="page('speaking')">Speaking</button>
+<button onclick="page('reminder')">⏰ Reminder</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+<div class="card">
+<h2>Welcome, Kelly 👋</h2>
+<p>Kwiga English buri munsi bizagufasha kuvuga no kumva neza.</p>
+<button class="btn" onclick="page('lesson')">
+Start Today's Lesson
+</button>
+</div>
+
+<div class="card">
+<h2>🎯 Today's Plan</h2>
+<p>📚 Lesson — 10 minutes</p>
+<p>🧠 Vocabulary — 5 minutes</p>
+<p>🗣️ Speaking — 10 minutes</p>
+<p>📝 Quiz — 5 minutes</p>
+</div>
+</section>
+
+
+<section id="lesson" class="page">
+
+<div class="card">
+<h2>📚 Lesson 1: Introducing Yourself</h2>
+
+<p><b>Hello!</b> — Muraho!</p>
+
+<p><b>My name is Kelly.</b> — Nitwa Kelly.</p>
+
+<p><b>I am from Rwanda.</b> — Nkomoka mu Rwanda.</p>
+
+<p><b>I live in Kigali.</b> — Mba i Kigali.</p>
+
+<p><b>I am learning English.</b> — Ndimo kwiga English.</p>
+
+<p><b>I want to speak English well.</b> — Ndashaka kuvuga English neza.</p>
+
+</div>
+
+<div class="card">
+<h2>🗣️ Speaking Practice</h2>
+
+<p>
+<b>
+Hello. My name is Kelly.
+I am from Rwanda.
+I live in Kigali.
+I am learning English.
+I want to speak English well.
+</b>
+</p>
+
+<button class="btn" onclick="complete('lesson1')">
+I Practiced ✓
+</button>
+
+</div>
+
+</section>
+
+
+<section id="words" class="page">
+
+<div class="card">
+
+<h2>🧠 Today's Vocabulary</h2>
+
+<div class="word"><b>Learn</b><span>Kwiga</span></div>
+<div class="word"><b>Speak</b><span>Kuvuga</span></div>
+<div class="word"><b>Listen</b><span>Kumva</span></div>
+<div class="word"><b>Read</b><span>Gusoma</span></div>
+<div class="word"><b>Write</b><span>Kwandika</span></div>
+<div class="word"><b>Understand</b><span>Gusobanukirwa</span></div>
+<div class="word"><b>Practice</b><span>Kwimenyereza</span></div>
+<div class="word"><b>Improve</b><span>Gutera imbere</span></div>
+<div class="word"><b>Question</b><span>Ikibazo</span></div>
+<div class="word"><b>Answer</b><span>Igisubizo</span></div>
+
+</div>
+</section>
+
+
+<section id="grammar" class="page">
+
+<div class="card">
+
+<h2>📘 Grammar: Present Simple</h2>
+
+<p>Present Simple ikoreshwa ku bintu ukora buri gihe.</p>
+
+<p><b>I eat food.</b> — Ndya ibiryo.</p>
+
+<p><b>I study English.</b> — Niga English.</p>
+
+<p><b>She goes to school.</b> — Ajya ku ishuri.</p>
+
+<p><b>They play football.</b> — Bakina football.</p>
+
+<hr>
+
+<p>⚠️ Vuga:</p>
+
+<p><b>She doesn't go.</b></p>
+
+<p>Ntuvuge:</p>
+
+<p><b>She doesn't goes.</b></p>
+
+</div>
+</section>
+
+
+<section id="quiz" class="page">
+
+<div class="card">
+
+<h2>📝 English Quiz</h2>
+
+<p><b>1. “Nitwa Kelly” ni iki?</b></p>
+
+<input id="answer1" placeholder="Write your answer in English">
+
+<button class="btn" onclick="checkQuiz()">
+Check Answer
+</button>
+
+<div id="quizResult" class="status" style="display:none"></div>
+
+</div>
+
+<div class="card">
+
+<p><b>2. “Mba i Kigali” ni iki?</b></p>
+
+<input id="answer2" placeholder="Write your answer">
+
+<button class="btn" onclick="checkQuiz2()">
+Check Answer
+</button>
+
+<div id="quizResult2" class="status" style="display:none"></div>
+
+</div>
+
+</section>
+
+
+<section id="speaking" class="page">
+
+<div class="card">
+
+<h2>🗣️ Speaking Challenge</h2>
+
+<p>Subiza ibi bibazo mu English:</p>
+
+<ol>
+
+<li>What is your name?</li>
+
+<li>Where are you from?</li>
+
+<li>Where do you live?</li>
+
+<li>Why are you learning English?</li>
+
+<li>What do you do every day?</li>
+
+</ol>
+
+<p>
+🎯 Challenge: Kora interuro 5 zivuga kuri wowe.
+</p>
+
+<button class="btn" onclick="complete('speaking')">
+I Practiced ✓
+</button>
+
+</div>
+
+</section>
+
+
+<section id="reminder" class="page">
+
+<div class="card">
+
+<h2>⏰ Daily Learning Reminder</h2>
+
+<p>
+Hitamo isaha ushaka kwigira buri munsi.
+</p>
+
+<input id="learningTime" type="time" value="20:00">
+
+<button class="btn" onclick="saveReminder()">
+🔔 Save Reminder
+</button>
+
+<button class="btn" onclick="testReminder()">
+Test Now
+</button>
+
+<div id="reminderStatus" class="status">
+No reminder set yet.
+</div>
+
+<p>
+<strong>Reminder:</strong>
+Emera notifications igihe browser ibigusabye.
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+English with Kelly 🇷🇼🇬🇧
+<br>
+Keep going, no matter what 💪
+</footer>
+
+
+<script>
+
+function page(id){
+
+document.querySelectorAll(".page")
+.forEach(function(x){
+x.classList.remove("active");
+});
+
+document.getElementById(id)
+.classList.add("active");
+
+window.scrollTo(0,0);
+
+}
+
+
+function complete(name){
+
+localStorage.setItem(name,"done");
+
+alert(
+"Excellent Kelly! 🎉\nKeep learning English every day."
+);
+
+}
+
+
+function checkQuiz(){
+
+let answer=
+document.getElementById("answer1")
+.value
+.toLowerCase()
+.trim();
+
+let result=
+document.getElementById("quizResult");
+
+result.style.display="block";
+
+if(answer.includes("my name is kelly")){
+
+result.innerHTML=
+"✅ Correct! Great job Kelly!";
+
+}else{
+
+result.innerHTML=
+"❌ Try again. Answer: My name is Kelly.";
+
+}
+
+}
+
+
+function checkQuiz2(){
+
+let answer=
+document.getElementById("answer2")
+.value
+.toLowerCase()
+.trim();
+
+let result=
+document.getElementById("quizResult2");
+
+result.style.display="block";
+
+if(answer.includes("i live in kigali")){
+
+result.innerHTML=
+"✅ Correct! Excellent!";
+
+}else{
+
+result.innerHTML=
+"❌ Try again. Answer: I live in Kigali.";
+
+}
+
+}
+
+
+async function saveReminder(){
+
+let time=
+document.getElementById("learningTime")
+.value;
+
+if(!time){
+
+alert("Please choose a time.");
+
+return;
+
+}
+
+localStorage.setItem(
+"englishReminder",
+time
+);
+
+if("Notification" in window){
+
+let permission=
+await Notification.requestPermission();
+
+if(permission==="granted"){
+
+document.getElementById("reminderStatus")
+.innerHTML=
+"✅ Reminder saved for "+time;
+
+}else{
+
+document.getElementById("reminderStatus")
+.innerHTML=
+"⚠️ Reminder saved, but notifications are not allowed.";
+
+}
+
+}else{
+
+document.getElementById("reminderStatus")
+.innerHTML=
+"⚠️ This browser does not support notifications.";
+
+}
+
+}
+
+
+function testReminder(){
+
+if(
+"Notification" in window &&
+Notification.permission==="granted"
+){
+
+new Notification(
+"English with Kelly 🇬🇧",
+{
+body:"Kelly, it's time to learn English! 📚"
+}
+);
+
+}else{
+
+alert(
+"First save the reminder and allow notifications."
+);
+
+}
+
+}
+
+
+let savedTime=
+localStorage.getItem("englishReminder");
+
+if(savedTime){
+
+document.getElementById("learningTime")
+.value=savedTime;
+
+document.getElementById("reminderStatus")
+.innerHTML=
+"✅ Reminder saved for "+savedTime;
+
+}
+
+</script>
+
+</body>
+  </html>
